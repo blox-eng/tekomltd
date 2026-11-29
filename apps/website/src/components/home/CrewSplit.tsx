@@ -43,7 +43,7 @@ export function CrewSplit({ crew, flip, tenures }: Props) {
                         <Glyph name={role.tool as GlyphKey} />
                         <div>
                             <b>{role.role}</b>
-                            <span className="mono">{tenures[i]}*</span>
+                            <span className="mono">{tenures[i]}</span>
                         </div>
                     </li>
                 ))}

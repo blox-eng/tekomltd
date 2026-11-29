@@ -55,6 +55,7 @@ test.describe('landing page', () => {
         const foreman = page.locator('section[data-crews] li[data-tool="plumb"]');
         await expect(foreman).toContainText('Foreman');
         await expect(foreman).toContainText('22 years at Tekom');
+        await expect(foreman).not.toContainText('*');
         await expect(page.locator('section[data-crews] li[data-tool] p')).toHaveCount(0);
         await expect(page.locator('section[data-crews] .stamp')).toHaveCount(0);
         await page.goto('/');

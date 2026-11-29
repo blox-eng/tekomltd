@@ -198,8 +198,7 @@ export const Stat = z.strictObject({ value: z.union([z.number(), text]), label: 
 export const CrewRole = z.strictObject({
     tool: z.enum(CREW_GLYPH_KEYS),
     role: L,
-    years: z.number().int().min(0),
-    quip: L
+    years: z.number().int().min(0)
 });
 
 export const Crew = z.strictObject({

@@ -17,15 +17,15 @@ profiles:
   - https://ksb.bg/member/tekom-ood/
 crew_headline:
   bg:
-    - Хората зад мазилката
+    - Хората зад сградите
     - Хората зад фасадите
     - Хората зад „Зелената баня“
   en:
-    - The people behind the plaster
+    - The people behind the buildings
     - The people behind the facades
     - The people behind the Green Bath
   de:
-    - Die Menschen hinter dem Putz
+    - Die Menschen hinter den Gebäuden
     - Die Menschen hinter den Fassaden
     - Die Menschen hinter dem „Grünen Bad“
 quote_cta: true

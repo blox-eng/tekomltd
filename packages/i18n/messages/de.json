@@ -44,8 +44,8 @@
     },
     "crew": {
         "photoPending": "Foto folgt",
-        "p": "Die Menschen, denen Sie auf der Baustelle und im Büro begegnen. Ihre Fotos folgen.",
-        "y": "J. bei Tekom"
+        "p": "Die meisten unserer Leute arbeiten seit Jahrzehnten mit uns. Ihre Erfahrung steckt in den Details, die in den Wänden verborgen bleiben.",
+        "y": "{n, plural, one {# Jahr} other {# Jahre}} bei Tekom"
     },
     "partnerServices": {
         "h": "Die Spezialisten, mit denen wir arbeiten",

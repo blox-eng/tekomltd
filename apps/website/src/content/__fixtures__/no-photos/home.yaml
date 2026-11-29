@@ -26,7 +26,6 @@ crews:
       - tool: plumb
         role: { bg: Бригадир, en: Foreman }
         years: 22
-        quip: { bg: Помолихме го да позира. Провери отвеса вместо това. }
   - key: office
     scene: office
     title: { bg: Екипът в офиса }
@@ -35,7 +34,6 @@ crews:
       - tool: key
         role: { bg: Управител }
         years: 30
-        quip: { bg: Подписва всеки протокол за предаване. }
 partner_services:
   - icon: blueprint
     title: { bg: Проверка на изпълнимостта }

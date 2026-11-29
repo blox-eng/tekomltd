@@ -1,29 +1,34 @@
 # Гласът на сайта / The site's voice
 
-Every text on tekomltd.com follows these rules, in Bulgarian, English and German. `content:check` enforces the ones a machine can see: it refuses an em dash and the price, luxury and bargain words of rules 3 and 4 in all three languages (`apps/website/src/content/voice.ts`). It skips `eu-programmes.yaml`, `publications.yaml` and the invitations page, because their wording is official.
+Every text on tekomltd.com follows this voice, in Bulgarian, English and German. It is guidance for the writer; no automated check enforces it while the voice is being reworked (2026-11-29).
 
 ## The reader
 
-Two readers at once:
-- a person who can pay for anything and has seen every brochure;
-- a person who counts every lev and fears a builder will cheat them.
+A person in Stara Zagora who is about to trust a builder with a house, a building or a facade. They have seen the brochures. They want two things: that the work is done properly and lasts, and that they will not have to manage the trades themselves.
 
-Both trust the same thing: a calm voice that states facts. Neither trusts a slogan.
+## The voice
+
+Calm, warm and confident. A family company with three decades behind it speaks the way an experienced master speaks to a client: politely, in full sentences, without hurry and without boasting.
+
+Model lines (the owner's, 2026-11-29):
+
+> На всеки детайл отделяме нужното внимание и време. Фасадата остава за десетилетия и трябва да бъде направена правилно.
+
+> Строим от основите до покрива със собствени бригади и с дългогодишни партньори. С някои от тях работим още от 2001 г.
 
 ## Rules
 
-1. **One fact beats one adjective.** Name the project, the year, the street, the m², the material, the system. "Калия, 2021: 1700 м² минерална вата" — not "качествена фасада".
-2. **Never claim what the repo does not prove.** Use only facts already in the content. Do not invent numbers, awards, people or dates.
-3. **No talk about price.** No "цена", "оферта", "бюджет", "количества", "договаряме", "евтино", "спестявате", "сметки", "инвестиция". We invite a visit (оглед) or a conversation, never a quote.
-4. **No luxury words and no bargain words.** No "висок клас", "лукс", "премиум", "ексклузивен", "мечта", "уникален", "перфектен", "достъпен".
-5. **No slogans.** A line that any builder in any country could say gets cut or gets a fact. "Нищо скрито", "Строим правилно", "Без изненади" are slogans.
-6. **No "X, а не Y".** Say what we do. Do not set it against an imagined bad builder.
-7. **No em dashes (—) in Bulgarian copy.** Use a comma, a colon or a new sentence. En dashes in ranges (9.00–18.00, 118–120) stay.
-8. **Short sentences.** One idea per sentence. Active voice. Present tense for what we do, past tense for what we built.
-9. **No jokes in captions.** Humour, if any, is one dry line in a section intro.
-10. **Plain words.** "Строим", "полагаме", "предаваме". Not "реализираме", "осъществяваме", "предлагаме решения".
-11. **"Вие" with a capital В** when we speak to the reader, as the site already does.
-12. **Calls to action are statements.** "Изпратете ни адреса. Идваме на оглед." Not "Обмисляте ли…?"
+1. **Say what the client gets, not what we do with our hands.** Care, time, precision, longevity, one team responsible. Do not list trades ("шпакловаме, боядисваме, редим плочки"). A list of work belongs on a service page, in its steps.
+2. **Imply, do not explain the mechanism.** "Фасадата трябва да бъде направена правилно" carries the warranty. "…за да важи гаранцията" sells it short.
+3. **Confidence without neediness (Never Split the Difference).** State the standard and stop. Never tell the reader what they gain ("Вашето време остава за Вас", "за да не се налага Вие…", "Така знаете…", "получавате…"). "Координацията на майсторите е изцяло наша" lets the reader draw the conclusion. Name a concern at most once, calmly ("Строежът е голямо решение."), and never argue against it or against "other builders". "Вие" appears only where the reader acts: the contact form, a call to action.
+4. **Family means tradition and longevity.** One name in one city since 1993, buildings that are still lived in, partners of many years. Never casual, never "we are like family".
+5. **Full sentences, first person plural.** "Строим", "отделяме", "поемаме". No clipped fragments ("Всеки слой получава времето си."), no brand name as the subject of every sentence, no crew quotes.
+6. **Facts support the feeling.** A year, a street, a building carry the proof. Use only facts already in the content. Do not invent numbers, awards, people or dates.
+7. **No talk about price.** No "цена", "оферта", "бюджет", "евтино", "спестявате", "инвестиция". We invite a visit (оглед) or a conversation, never a quote.
+8. **No luxury words and no hype.** No "висок клас", "лукс", "премиум", "ексклузивен", "мечта", "уникален", "перфектен", "неповторим", "незабравим", "изживяване", "решения", "поставяме стандарти". Quality is shown, not named.
+9. **No slogans and no "X, а не Y".** A line that any builder anywhere could say needs a fact or goes.
+10. **Correct Bulgarian (ИБЕ БАН norms).** „…“ quotes; a space before "г." ("от 1993 г."); "Вие, Ви, Вас, Ваш" with a capital; no em dash (—), use a comma, a colon or a new sentence; en dashes only in ranges (9.00–18.00); "м²" with a non-breaking space after the number; full article on the subject.
+11. **Calls to action are calm statements or one polite verb.** "Поискайте оглед", "Разкажете ни за обекта". No urgency, no exclamation marks.
 
 ## Legal and EU texts
 

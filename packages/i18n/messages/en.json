@@ -44,8 +44,8 @@
     },
     "crew": {
         "photoPending": "Photo pending",
-        "p": "The people you will meet on site and in the office. Their photos are coming.",
-        "y": "years at Tekom"
+        "p": "Most of our people have worked with us for decades. Their experience is in the details that stay hidden in the walls.",
+        "y": "{n, plural, one {# year} other {# years}} at Tekom"
     },
     "partnerServices": {
         "h": "The specialists we work with",

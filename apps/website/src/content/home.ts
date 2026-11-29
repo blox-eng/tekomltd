@@ -12,7 +12,7 @@ export type Panel =
     | { kind: 'crew_stat'; afterProjectIndex: number; statValue: string; unit: string; body: string; unconfirmed: boolean }
     | { kind: 'invite'; afterProjectIndex: number; label: string; lead: string; turns: string[]; body: string };
 
-export type CrewRoleView = { tool: string; role: string; years: number; quip: string };
+export type CrewRoleView = { tool: string; role: string; years: number };
 export type Crew = { key: 'site' | 'office'; scene: 'site' | 'office'; title: string; body: string; groupPhoto: Img | null; roles: CrewRoleView[] };
 
 export type HomeData = {
@@ -62,7 +62,7 @@ export function getHome(locale: Locale, root: string = defaultRoot()): HomeData 
             title: t(c.title),
             body: t(c.body),
             groupPhoto: imgOrNull(root, HOME_FILE, c.group_photo, t(c.title)),
-            roles: c.roles.map((r) => ({ tool: r.tool, role: t(r.role), years: r.years, quip: t(r.quip) }))
+            roles: c.roles.map((r) => ({ tool: r.tool, role: t(r.role), years: r.years }))
         })),
         partnerServices: home.partner_services.map((s) => ({ icon: s.icon, title: t(s.title), body: t(s.body) })),
         brands: home.materials.map((b) => ({ name: b.name, url: b.url ?? null, logo: loadImg(root, HOME_FILE, b.logo, b.name) })),

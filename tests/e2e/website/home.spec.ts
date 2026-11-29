@@ -49,6 +49,19 @@ test.describe('landing page', () => {
         expect(before).not.toBe(accent);
     });
 
+    // #62: the crew section names each person's role and tenure; no task line and no "photo pending" stamp.
+    test('a crew role shows its name and years at Tekom, with no task line or stamp', async ({ page }) => {
+        await page.goto('/en');
+        const foreman = page.locator('section[data-crews] li[data-tool="plumb"]');
+        await expect(foreman).toContainText('Foreman');
+        await expect(foreman).toContainText('22 years at Tekom');
+        await expect(foreman).not.toContainText('*');
+        await expect(page.locator('section[data-crews] li[data-tool] p')).toHaveCount(0);
+        await expect(page.locator('section[data-crews] .stamp')).toHaveCount(0);
+        await page.goto('/');
+        await expect(page.locator('section[data-crews] li[data-tool="plumb"]')).toContainText('22 години в ТЕКОМ');
+    });
+
     test('the partners section is absent when no partner exists', async ({ page }) => {
         await page.goto('/en');
         await expect(page.locator('[data-partners]')).toHaveCount(0);

@@ -6,7 +6,7 @@ import { CrewRole, EuProgramme, Home, L, LegalPage, Page, Partner, Project, Prom
 const fixture = (name: string) => join(__dirname, '__fixtures__', name);
 
 const minimal = { slug: 'a-b', title: { bg: 'Заглавие' }, place: { bg: 'Стара Загора' } };
-const role = { tool: 'plumb', role: { bg: 'Бригадир' }, years: 22, quip: { bg: 'Шега' } };
+const role = { tool: 'plumb', role: { bg: 'Бригадир' }, years: 22 };
 
 describe('L', () => {
     it('needs Bulgarian', () => expect(L.safeParse({ en: 'x' }).success).toBe(false));

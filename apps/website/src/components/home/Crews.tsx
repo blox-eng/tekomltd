@@ -21,7 +21,7 @@ export async function Crews({ locale, crews, headline }: Props) {
                 <p>{t('p')}</p>
             </div>
             {crews.map((crew, i) => (
-                <CrewSplit key={crew.key} crew={crew} flip={i % 2 === 1} yearsLabel={t('y')} stampLabel={t('photoPending')} />
+                <CrewSplit key={crew.key} crew={crew} flip={i % 2 === 1} tenures={crew.roles.map((role) => t('y', { n: role.years }))} />
             ))}
         </section>
     );

@@ -237,90 +237,54 @@ crews:
           en: Foreman
           de: Vorarbeiter
         years: 22
-        quip:
-          bg: Разпределя хората на обекта и проверява отвеса.
-          en: Assigns the people on site and checks the plumb line.
-          de: Teilt die Leute auf der Baustelle ein und prüft das Lot.
       - tool: trowel
         role:
           bg: Мазач
           en: Plasterer
           de: Verputzer
         years: 15
-        quip:
-          bg: Маже стените и таваните.
-          en: Plasters the walls and ceilings.
-          de: Verputzt Wände und Decken.
       - tool: boards
         role:
           bg: Изолировчик
           en: Insulation fitter
           de: Dämmmonteur
         years: 11
-        quip:
-          bg: Лепи топлоизолацията по фасадите.
-          en: Fixes the thermal insulation to the facades.
-          de: Klebt die Wärmedämmung an die Fassaden.
       - tool: roller
         role:
           bg: Бояджия
           en: Painter
           de: Maler
         years: 18
-        quip:
-          bg: Шпаклова и боядисва стените.
-          en: Fills and paints the walls.
-          de: Spachtelt und streicht die Wände.
       - tool: tiles
         role:
           bg: Плочкаджия
           en: Tiler
           de: Fliesenleger
         years: 14
-        quip:
-          bg: Реди плочки и камък по подове, бани и тераси.
-          en: Lays tile and stone on floors, in bathrooms and on terraces.
-          de: Verlegt Fliesen und Stein auf Böden, in Bädern und auf Terrassen.
       - tool: spatula
         role:
           bg: Декоративни покрития
           en: Decorative finishes
           de: Dekorative Beschichtungen
         years: 12
-        quip:
-          bg: Полага декоративни и венециански мазилки.
-          en: Applies decorative and Venetian plaster.
-          de: Trägt Dekorputz und venezianischen Putz auf.
       - tool: hat
         role:
           bg: Технически ръководител
           en: Site manager
           de: Bauleiter
         years: 25
-        quip:
-          bg: Води строежа по проекта и съставя протоколите за всеки етап.
-          en: Runs the build to the design and draws up the protocols for every stage.
-          de: Führt den Bau nach dem Projekt und erstellt die Protokolle für jede Etappe.
       - tool: brick
         role:
           bg: Зидар
           en: Mason
           de: Maurer
         years: 20
-        quip:
-          bg: Зида стени от тухли и блокове.
-          en: Builds walls in brick and block.
-          de: Mauert Wände aus Ziegeln und Blocksteinen.
       - tool: truss
         role:
           bg: Дърводелец, покриви
           en: Carpenter, roofs
           de: Zimmermann, Dächer
         years: 13
-        quip:
-          bg: Прави дървените конструкции на покривите.
-          en: Builds the timber roof structures.
-          de: Baut die Holzkonstruktionen der Dächer.
   - key: office
     scene: office
     title:
@@ -338,40 +302,24 @@ crews:
           en: Managing director
           de: Geschäftsführer
         years: 30
-        quip:
-          bg: Ръководи фирмата и подписва всеки протокол за предаване.
-          en: Runs the company and signs every handover protocol.
-          de: Leitet die Firma und unterschreibt jedes Übergabeprotokoll.
       - tool: ledger
         role:
           bg: Счетоводител
           en: Accountant
           de: Buchhalter
         years: 19
-        quip:
-          bg: Води счетоводството и документите на фирмата.
-          en: Keeps the company's accounts and documents.
-          de: Führt die Buchhaltung und die Unterlagen der Firma.
       - tool: square
         role:
           bg: Проектант
           en: Design engineer
           de: Planer
         years: 16
-        quip:
-          bg: Чертае и проверява проектите, преди да започне строежът.
-          en: Draws and checks the designs before construction starts.
-          de: Zeichnet und prüft die Pläne, bevor der Bau beginnt.
       - tool: laptop
         role:
           bg: IT
           en: IT
           de: IT
         years: 6
-        quip:
-          bg: Поддържа компютрите, сайта и дневника на обектите.
-          en: Looks after the computers, the website and the site log.
-          de: Betreut die Computer, die Website und das Bautagebuch.
 partner_services:
   - icon: blueprint
     title:

@@ -157,90 +157,54 @@ crews:
           en: Foreman
           de: Vorarbeiter
         years: 22
-        quip:
-          bg: Помолихме го да позира. Провери отвеса вместо това.
-          en: Asked to pose. Checked the plumb line instead.
-          de: Sollte posieren. Prüfte stattdessen das Lot.
       - tool: trowel
         role:
           bg: Мазач
           en: Plasterer
           de: Stuckateur
         years: 15
-        quip:
-          bg: Ще се усмихне, като изсъхне мазилката.
-          en: Will smile once the plaster dries.
-          de: Lächelt, sobald der Putz trocken ist.
       - tool: boards
         role:
           bg: Топлоизолации
           en: Insulation
           de: Dämmung
         years: 11
-        quip:
-          bg: Предпочита да го снимаме с термокамера.
-          en: Prefers to be photographed in thermal imaging.
-          de: Lässt sich lieber per Wärmebild fotografieren.
       - tool: roller
         role:
           bg: Бояджия
           en: Painter
           de: Maler
         years: 18
-        quip:
-          bg: Казва, че стената е портретът.
-          en: Says the wall is the portrait.
-          de: Sagt, die Wand sei das Porträt.
       - tool: tiles
         role:
           bg: Плочкаджия
           en: Tiler
           de: Fliesenleger
         years: 14
-        quip:
-          bg: Записахме го за снимки. Нареди 40 м² плочки вместо това.
-          en: Booked for the shoot. Laid 40 m² of tile instead.
-          de: Zum Shooting gebucht. Verlegte stattdessen 40 m² Fliesen.
       - tool: spatula
         role:
           bg: Декоративни покрития
           en: Decorative finishes
           de: Dekorputz
         years: 12
-        quip:
-          bg: Венецианската мазилка иска седем слоя. Тя също.
-          en: Venetian plaster takes seven coats. So does she.
-          de: Venezianischer Putz braucht sieben Schichten. Sie auch.
       - tool: hat
         role:
           bg: Технически ръководител
           en: Site manager
           de: Bauleiter
         years: 25
-        quip:
-          bg: Отложи снимката заради бетониране.
-          en: Rescheduled the photo for a concrete pour.
-          de: Fototermin wegen Betonage verschoben.
       - tool: brick
         role:
           bg: Зидар
           en: Mason
           de: Maurer
         years: 20
-        quip:
-          bg: Наредил е повече тухли, отколкото селфита е направил.
-          en: Has laid more bricks than he has taken selfies.
-          de: Mehr Ziegel gesetzt als Selfies gemacht.
       - tool: truss
         role:
           bg: Дърводелец, покриви
           en: Carpenter, roofs
           de: Zimmermann, Dächer
         years: 13
-        quip:
-          bg: Мери два пъти. Още не е готов за близък план.
-          en: Measured twice. Still not ready for his close-up.
-          de: Zweimal gemessen. Noch nicht bereit fürs Close-up.
   - key: office
     scene: office
     title:
@@ -258,40 +222,24 @@ crews:
           en: Managing director
           de: Geschäftsführer
         years: 30
-        quip:
-          bg: Подписва всеки протокол за предаване. Снимката още не я е одобрил.
-          en: Signs off every handover. Has not signed off on this photo yet.
-          de: Zeichnet jede Übergabe ab. Dieses Foto noch nicht.
       - tool: ledger
         role:
           bg: Счетоводител
           en: Accountant
           de: Buchhalter
         years: 19
-        quip:
-          bg: Изчисли фотосесията до последния цент. Ще се появи, щом бъде фактурирана.
-          en: Priced the photo shoot to the last cent. Will appear once it is invoiced.
-          de: Hat das Shooting auf den Cent kalkuliert. Erscheint, sobald es fakturiert ist.
       - tool: square
         role:
           bg: Проектант
           en: Design engineer
           de: Planer
         years: 16
-        quip:
-          bg: Начерта общата снимка в мащаб. Забрави да се включи в нея.
-          en: Drew the group photo to scale. Forgot to draw himself in.
-          de: Hat das Gruppenfoto maßstabsgetreu gezeichnet. Sich selbst vergessen.
       - tool: laptop
         role:
           bg: IT
           en: IT
           de: IT
         years: 6
-        quip:
-          bg: Казва, че снимката е в облака. Облака никой не го е виждал.
-          en: Says the photo is in the cloud. Nobody has seen the cloud.
-          de: Sagt, das Foto sei in der Cloud. Niemand hat die Cloud gesehen.
 partner_services:
   - icon: blueprint
     title:

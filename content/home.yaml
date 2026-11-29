@@ -12,49 +12,49 @@ rail_panels:
       de: Fassaden
     body:
       bg: На всеки детайл отделяме нужното внимание и време. Фасадата остава за десетилетия и трябва да бъде направена правилно.
-      en: Thermal insulation, decorative plaster and stone cladding. Our facade crew lays them to the manufacturer's system, so the warranty holds.
-      de: Wärmedämmung, Dekorputz und Steinverkleidungen. Unser Fassadenteam verlegt sie nach dem System des Herstellers, damit die Garantie gilt.
+      en: We give every detail the attention and time it needs. A facade stands for decades, and it has to be done right.
+      de: Jedem Detail geben wir die Aufmerksamkeit und die Zeit, die es braucht. Eine Fassade bleibt für Jahrzehnte, und sie muss richtig gemacht werden.
   - kind: capability
     after_project_index: 1
     accent: false
     label:
       bg: Довършителни работи
-      en: The same crew inside
-      de: Dasselbe Team auch innen
+      en: Finishing work
+      de: Ausbau
     title:
       bg: Интериори
-      en: Interiors & painting
-      de: Innenausbau & Malerarbeiten
+      en: Interiors
+      de: Innenräume
     body:
-      bg: Довършителните работи са това, което остава пред погледа всеки ден. Поемаме ги изцяло и ги водим докрай, а координацията на майсторите е изцяло наша.
-      en: We fill and paint walls and lay tile and stone. The same people finish the first room and the last.
-      de: Wir spachteln, streichen und verlegen Fliesen und Stein. Den ersten und den letzten Raum stellen dieselben Leute fertig.
+      bg: Пропорциите, материалите, фугите и линиите решават как ще изглежда едно пространство. Малките решения по време на строежа остават за години, затова ги вземаме внимателно и навреме.
+      en: Proportions, materials, joints and lines decide how a room will look. Small decisions made during construction last for years, so we make them carefully and in good time.
+      de: Proportionen, Materialien, Fugen und Linien bestimmen, wie ein Raum wirkt. Kleine Entscheidungen während des Baus bleiben für Jahre, deshalb treffen wir sie sorgfältig und rechtzeitig.
   - kind: capability
     after_project_index: 2
     accent: false
     label:
       bg: От основите до ключа
-      en: Our own crew
-      de: Eigenes Team
+      en: From the foundations to the keys
+      de: Vom Fundament bis zum Schlüssel
     title:
       bg: Нови сгради
       en: New buildings
       de: Neubauten
     body:
       bg: Строим от основите до покрива със собствени бригади и с дългогодишни партньори. С някои от тях работим още от 2001 г.
-      en: We pour the foundations and the structure, build the walls and put on the roof. The building is our responsibility from the first concrete to the handover of the keys.
-      de: Wir gießen Fundament und Tragwerk, mauern die Wände und decken das Dach. Vom ersten Beton bis zur Schlüsselübergabe tragen wir die Verantwortung.
+      en: We build from the foundations to the roof with our own crews and long-standing partners. With some of them we have worked since 2001.
+      de: Wir bauen vom Fundament bis zum Dach mit eigenen Teams und langjährigen Partnern. Mit einigen von ihnen arbeiten wir seit 2001.
   - kind: crew_stat
     after_project_index: 3
     stat_value: "{years}"
     unit:
       bg: години в Стара Загора
-      en: years on site
-      de: Jahre auf der Baustelle
+      en: years in Stara Zagora
+      de: Jahre in Stara Sagora
     body:
-      bg: ТЕКОМ е семейна фирма, основана през 1993 г. Оттогава строим в Стара Загора под едно и също име, а в сградите ни от първите години се живее и днес.
-      en: A family company from Stara Zagora. The people who start your project also finish it.
-      de: Ein Familienunternehmen aus Stara Sagora. Die Leute, die Ihr Projekt beginnen, stellen es auch fertig.
+      bg: ТЕКОМ е семейна фирма, основана в Стара Загора през 1993 г. Сградите, които построихме в първите си години, стоят и днес така, както ги предадохме.
+      en: Tekom is a family company, founded in Stara Zagora in 1993. The buildings we put up in our first years still stand as we handed them over.
+      de: Tekom ist ein Familienunternehmen, 1993 in Stara Sagora gegründet. Die Gebäude aus unseren ersten Jahren stehen heute noch so, wie wir sie übergeben haben.
     unconfirmed: false
   - kind: capability
     after_project_index: 4
@@ -65,38 +65,38 @@ rail_panels:
       de: Partner
     title:
       bg: Специалистите за останалото
-      en: Specialists for the rest
-      de: Spezialisten für den Rest
+      en: The specialists for the rest
+      de: Die Spezialisten für den Rest
     body:
-      bg: Дограмата, кухните, инсталациите и градината поверяваме на партньори, с които работим от години. Координираме ги на обекта и отговаряме за работата им.
-      en: Windows and doors, kitchens, installations, landscaping. We give this work to partners and coordinate it on your site.
-      de: Fenster und Türen, Küchen, Installationen, Gartengestaltung. Wir vergeben diese Arbeiten an Partner und koordinieren sie auf Ihrer Baustelle.
+      bg: Дограмата, кухните, инсталациите и градината поверяваме на партньори, с които работим от години. Координацията им на обекта е изцяло наша.
+      en: Windows, kitchens, installations and gardens we entrust to partners we have worked with for years. Their coordination on site is entirely ours.
+      de: Fenster, Küchen, Installationen und Gärten vertrauen wir Partnern an, mit denen wir seit Jahren arbeiten. Ihre Koordination auf der Baustelle liegt ganz bei uns.
   - kind: capability
     after_project_index: 8
     accent: false
     label:
-      bg: Наследство
-      en: What we do
-      de: Was wir tun
+      bg: За бъдещето на миналото
+      en: For the future of the past
+      de: Für die Zukunft der Vergangenheit
     title:
       bg: Реставрация
       en: Restoration
       de: Restaurierung
     body:
-      bg: Възстановили сме родова къща в Чепеларе, „Зелената баня“ от 1929 г. и параклис с тухлен купол. Към всяка стара сграда подхождаме с уважение и я възстановяваме по запазените образци и снимки.
-      en: The family house in Chepelare, the 1929 Green Bath, a chapel with a brick dome. We restore facades, windows and masonry from surviving originals and photographs.
-      de: Das Familienhaus in Tschepelare, das „Grüne Bad“ von 1929, eine Kapelle mit Ziegelkuppel. Wir stellen Fassaden, Fenster und Mauerwerk nach erhaltenen Vorlagen und Fotos wieder her.
+      bg: Родова къща в Чепеларе, „Зелената баня“ от 1929 г., параклис с тухлен купол. Възстановяваме старите сгради с уважение към историята им, по запазените образци и снимки.
+      en: A family house in Chepelare, the 1929 Green Bath, a chapel with a brick dome. We restore old buildings with respect for their history, from surviving originals and photographs.
+      de: Ein Familienhaus in Tschepelare, das „Grüne Bad“ von 1929, eine Kapelle mit Ziegelkuppel. Wir restaurieren alte Gebäude mit Respekt vor ihrer Geschichte, nach erhaltenen Vorlagen und Fotos.
   - kind: crew_stat
     after_project_index: 9
     stat_value: "1"
     unit:
       bg: екип от първия оглед до ключа
-      en: crew, from the foundations to the keys
-      de: Team, vom Fundament bis zum Schlüssel
+      en: team, from the first visit to the keys
+      de: Team, vom ersten Termin bis zum Schlüssel
     body:
-      bg: 'Един и същ екип води обекта от първия оглед до предаването на ключа: графика, бригадите и материалите.'
-      en: Our own people build the structure, the facades and the finishing work. We bring in partners only where a specialist does the job better.
-      de: Rohbau, Fassaden und Ausbau führen unsere eigenen Leute aus. Partner holen wir nur dort dazu, wo ein Spezialist die Arbeit besser macht.
+      bg: Управителят на фирмата участва във всеки обект до предаването му. Организацията и изпълнението водим ние, а Вие се съсредоточавате върху своя дом.
+      en: The managing director is involved in every project until its handover. We run the organisation and the construction; you can focus on your home.
+      de: Der Geschäftsführer ist an jedem Projekt bis zur Übergabe beteiligt. Organisation und Ausführung liegen bei uns, und Sie können sich auf Ihr Zuhause konzentrieren.
     unconfirmed: false
   - kind: capability
     after_project_index: 11
@@ -107,12 +107,12 @@ rail_panels:
       de: Wie wir arbeiten
     title:
       bg: Дневник на обекта
-      en: You see your site every day
-      de: Sie sehen Ihre Baustelle jeden Tag
+      en: The site log
+      de: Das Bautagebuch
     body:
-      bg: Всеки работен ден на обекта се документира със снимки, протоколи и списък на вложените материали. Дневникът се предава заедно с ключа.
-      en: Every day we upload photos, protocols and lists of the materials used to a shared site log. At handover you know what went into every layer.
-      de: Jeden Tag laden wir Fotos, Protokolle und Listen der verbauten Materialien in ein gemeinsames Bautagebuch. Bei der Übergabe wissen Sie, was in jeder Schicht verbaut ist.
+      bg: Зад всеки завършен дом стоят стотици решения, които никой не вижда. Записваме ги ден по ден, със снимки, протоколи и вложените материали, и предаваме дневника заедно с ключа.
+      en: Behind every finished home stand hundreds of decisions no one sees. We record them day by day, with photos, protocols and the materials used, and hand over the log with the keys.
+      de: Hinter jedem fertigen Zuhause stehen Hunderte Entscheidungen, die niemand sieht. Wir halten sie Tag für Tag fest, mit Fotos, Protokollen und den verbauten Materialien, und übergeben das Bautagebuch zusammen mit dem Schlüssel.
   - kind: invite
     after_project_index: 6
     label:
@@ -135,8 +135,8 @@ rail_panels:
         de: Ihr Büro
     body:
       bg: Строежът е голямо решение. Всеки наш обект е започнал с разговор и оглед на място.
-      en: Tell us what you want to build or renovate. We come for a site visit.
-      de: Erzählen Sie uns, was Sie bauen oder renovieren möchten. Wir kommen zu einem Vor-Ort-Termin.
+      en: Building is a big decision. Every one of our projects began with a conversation and a site visit.
+      de: Bauen ist eine große Entscheidung. Jedes unserer Projekte begann mit einem Gespräch und einem Vor-Ort-Termin.
   - kind: invite
     after_project_index: 99
     label:
@@ -159,8 +159,8 @@ rail_panels:
         de: Ihre Fassade
     body:
       bg: Всеки обект започва с разговор и оглед на място.
-      en: Tell us what you want to build or renovate. We come for a site visit.
-      de: Erzählen Sie uns, was Sie bauen oder renovieren möchten. Wir kommen zu einem Vor-Ort-Termin.
+      en: Every project begins with a conversation and a site visit.
+      de: Jedes Projekt beginnt mit einem Gespräch und einem Vor-Ort-Termin.
 promises:
   - title:
       bg: Оглед преди началото
@@ -172,28 +172,28 @@ promises:
       de: Wir kommen auf die Baustelle, gehen das Projekt durch und beschreiben jede Etappe, bevor wir beginnen.
   - title:
       bg: Всеки слой на мястото си
-      en: To the manufacturer's system
-      de: Nach dem System des Herstellers
+      en: Every layer in its place
+      de: Jede Schicht an ihrem Platz
     body:
       bg: Полагаме всеки материал така, както го предвиждат производителят и българските норми, и описваме къде е вграден.
-      en: We lay every layer to the manufacturer's system and Bulgarian standards. You know which material went in and where.
-      de: Wir bauen jede Schicht nach dem System des Herstellers und den bulgarischen Normen auf. Sie wissen, welches Material wo verbaut ist.
+      en: We lay every material as the manufacturer and Bulgarian standards intend, and record where it went in.
+      de: Wir verbauen jedes Material so, wie es der Hersteller und die bulgarischen Normen vorsehen, und halten fest, wo es verbaut ist.
   - title:
       bg: Снимки на всеки скрит слой
       en: A photo of every hidden layer
       de: Fotos von jeder verdeckten Schicht
     body:
       bg: Изолациите, хидроизолациите и инсталациите остават скрити в стените. Преди да ги покрием, ги снимаме и описваме в протокол.
-      en: "We photograph and record in protocols everything we later cover: insulation, waterproofing, installations."
-      de: "Wir fotografieren und protokollieren alles, was wir später verdecken: Dämmung, Abdichtung, Installationen."
+      en: Insulation, waterproofing and installations stay hidden in the walls. Before we cover them, we photograph them and record them in a protocol.
+      de: Dämmung, Abdichtung und Installationen bleiben in den Wänden verborgen. Bevor wir sie verdecken, fotografieren wir sie und halten sie in einem Protokoll fest.
   - title:
       bg: Предаване стая по стая
       en: Handover room by room
       de: Übergabe Raum für Raum
     body:
       bg: Предаваме обекта стая по стая, с документите и гаранциите, подредени на едно място.
-      en: You accept the building room by room. You get the documents and warranties in one place.
-      de: Sie nehmen das Objekt Raum für Raum ab. Unterlagen und Garantien erhalten Sie an einem Ort.
+      en: We hand over room by room, with the documents and warranties gathered in one place.
+      de: Wir übergeben Raum für Raum, mit den Unterlagen und Garantien an einem Ort.
 stats:
   - value: "{years}"
     label:
@@ -228,8 +228,8 @@ crews:
       de: Das Team auf der Baustelle
     body:
       bg: Хората, които строят, изолират и довършват всеки обект. С повечето от тях работим от много години.
-      en: From the foundations to the last coat of paint. Usually on the scaffolding.
-      de: Vom Fundament bis zum letzten Anstrich. Meist auf dem Gerüst.
+      en: The people who build, insulate and finish every project. We have worked with most of them for many years.
+      de: Die Menschen, die jedes Projekt bauen, dämmen und ausbauen. Mit den meisten arbeiten wir seit vielen Jahren.
     roles:
       - tool: plumb
         role:
@@ -329,8 +329,8 @@ crews:
       de: Das Team im Büro
     body:
       bg: Тук се планират графикът, материалите и документите на всеки обект.
-      en: Designs, material orders, documents and the phone we answer when you call.
-      de: Projekte, Materialbestellungen, Unterlagen und das Telefon, an dem wir Ihnen antworten.
+      en: Where the schedule, the materials and the documents of every project are planned.
+      de: Hier werden Zeitplan, Material und Unterlagen jedes Projekts geplant.
     roles:
       - tool: key
         role:

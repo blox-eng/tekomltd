@@ -27,7 +27,7 @@
     },
     "why": {
         "h": "Wir fotografieren jede Schicht, <em>bevor wir sie verdecken.</em>",
-        "p": "Dämmung, Abdichtung und Installationen bleiben in den Wänden verborgen. Wir fotografieren sie und halten sie in einem Protokoll fest. Sie sehen sie im Bautagebuch Ihrer Baustelle."
+        "p": "Dämmung, Abdichtung und Installationen bleiben in den Wänden verborgen. Wir fotografieren sie und halten sie in einem Protokoll fest, das im Bautagebuch bleibt."
     },
     "map": {
         "h": "Wo wir gebaut haben",
@@ -37,19 +37,19 @@
     },
     "materials": {
         "h": "Materialien, mit denen wir arbeiten",
-        "p": "Wir verarbeiten jedes System so, wie der Hersteller es beschreibt. So gilt auch seine Garantie."
+        "p": "Wir arbeiten mit Herstellern, denen wir seit Jahren vertrauen, und verbauen jedes System genau so, wie es vorgesehen ist."
     },
     "partners": {
         "h": "Partner"
     },
     "crew": {
         "photoPending": "Foto folgt",
-        "p": "Unsere Leute auf der Baustelle und im Büro. Ihre Fotos folgen.",
+        "p": "Die Menschen, denen Sie auf der Baustelle und im Büro begegnen. Ihre Fotos folgen.",
         "y": "J. bei Tekom"
     },
     "partnerServices": {
-        "h": "Den Rest übernehmen unsere Partner",
-        "p": "Fenster und Türen, Küchen, Installationen und Gartengestaltung. Wir koordinieren die Partner auf der Baustelle und stehen für ihre Arbeit ein.",
+        "h": "Die Spezialisten, mit denen wir arbeiten",
+        "p": "Fenster, Küchen, Installationen und Gärten vertrauen wir langjährigen Partnern an. Wir koordinieren sie auf der Baustelle und stehen für ihre Arbeit ein.",
         "k": "Über Partner"
     },
     "project": {
@@ -118,7 +118,7 @@
     },
     "contact": {
         "h": "Erzählen Sie uns von Ihrem Projekt",
-        "p": "Wir antworten innerhalb eines Werktags. Danach kommen wir zu einem Vor-Ort-Termin zu Ihnen.",
+        "p": "Wir antworten innerhalb eines Werktags und kommen danach zu einem Vor-Ort-Termin.",
         "phone": "Telefon",
         "office": "Büro",
         "email": "E-Mail"
@@ -149,7 +149,7 @@
     },
     "service": {
         "label": "Leistung",
-        "benefits": "Was Sie bekommen",
+        "benefits": "Aus unserer Arbeit",
         "faq": "Fragen",
         "table": "Die Projekte im Überblick",
         "project": "Projekt",

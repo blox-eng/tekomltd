@@ -20,7 +20,7 @@ Model lines (the owner's, 2026-11-29):
 
 1. **Say what the client gets, not what we do with our hands.** Care, time, precision, longevity, one team responsible. Do not list trades ("шпакловаме, боядисваме, редим плочки"). A list of work belongs on a service page, in its steps.
 2. **Imply, do not explain the mechanism.** "Фасадата трябва да бъде направена правилно" carries the warranty. "…за да важи гаранцията" sells it short.
-3. **Low risk, said politely.** We take the job whole, coordinate the trades and answer for the result. The client's time stays theirs. Never set this against "other builders".
+3. **Confidence without neediness (Never Split the Difference).** State the standard and stop. Never tell the reader what they gain ("Вашето време остава за Вас", "за да не се налага Вие…", "Така знаете…", "получавате…"). "Координацията на майсторите е изцяло наша" lets the reader draw the conclusion. Name a concern at most once, calmly ("Строежът е голямо решение."), and never argue against it or against "other builders". "Вие" appears only where the reader acts: the contact form, a call to action.
 4. **Family means tradition and longevity.** One name in one city since 1993, buildings that are still lived in, partners of many years. Never casual, never "we are like family".
 5. **Full sentences, first person plural.** "Строим", "отделяме", "поемаме". No clipped fragments ("Всеки слой получава времето си."), no brand name as the subject of every sentence, no crew quotes.
 6. **Facts support the feeling.** A year, a street, a building carry the proof. Use only facts already in the content. Do not invent numbers, awards, people or dates.

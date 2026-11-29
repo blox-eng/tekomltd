@@ -18,7 +18,9 @@ describe('voiceProblems', () => {
         ['Request a quote', 'quote'],
         ['premium construction', 'premium'],
         ['Angebot anfragen', 'Angebot'],
-        ['hochwertiger Innenausbau', 'hochwertiger']
+        ['hochwertiger Innenausbau', 'hochwertiger'],
+        ['неповторима гледка', 'неповторима'],
+        ['незабравимо преживяване', 'незабравимо']
     ])('rejects the price or luxury word in "%s"', (text, word) => {
         expect(voiceProblems(text)).toEqual([`"${word}": no price, luxury or bargain words (docs/VOICE.md)`]);
     });

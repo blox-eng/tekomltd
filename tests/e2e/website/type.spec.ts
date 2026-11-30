@@ -14,5 +14,9 @@ test('running text and buttons ask for standard Cyrillic, headings keep the Bulg
 
 test('project names are set in the display face', async ({ page }) => {
     await page.goto('/projects');
-    expect(await style(page.locator('main h3').first(), 'font-family')).toMatch(/Cormorant/);
+    // next/font names the face after its export, so compare with whatever --f-display holds.
+    const firstFamily = (value: string) => value.split(',')[0]!.replace(/["']/g, '').trim();
+    const displayFace = firstFamily(await style(page.locator('html'), '--f-display'));
+    expect(displayFace).not.toBe('');
+    expect(firstFamily(await style(page.locator('main h3').first(), 'font-family'))).toBe(displayFace);
 });

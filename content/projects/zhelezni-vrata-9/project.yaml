@@ -24,13 +24,13 @@ on_rail: true
 wp_id: 1351
 wp_slug: residential-building-garages-zhelezni-9
 meta_title:
-  bg: Жилищна сграда на ул. „Железни врата“ 9, Стара Загора
-  en: Apartment building, 9 Zhelezni Vrata St, Stara Zagora
+  bg: Жилищна сграда, ул. „Железни врата“ 9, Стара Загора
+  en: Apartments at 9 Zhelezni Vrata St, Stara Zagora
   de: Wohnhaus, ul. Zhelezni Vrata 9, Stara Sagora
 meta_description:
   bg: Пет етажа с девет апартамента и четири гаража, построени след археологически проучвания. ТЕКОМ беше съинвеститор и строител. Фасада Баумит Нанопор.
   en: Five storeys with nine flats and four garages, built after archaeological excavations. Tekom was co-investor and builder. Baumit Nanopor facade.
-  de: Fünf Geschosse mit neun Wohnungen und vier Garagen, gebaut nach archäologischen Ausgrabungen. Tekom war Mitinvestor und Bauunternehmer. Fassade aus Baumit Nanopor.
+  de: Fünf Geschosse mit neun Wohnungen und vier Garagen, gebaut nach archäologischen Ausgrabungen. Tekom war Mitinvestor und Bauunternehmer. Fassade Baumit Nanopor.
 images:
   - file: zhelezni-vrata-9-1-retouched.jpg
     alt:

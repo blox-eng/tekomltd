@@ -1,12 +1,24 @@
-import { Cormorant_Garamond, IBM_Plex_Mono, Sofia_Sans } from 'next/font/google';
+import localFont from 'next/font/local';
 
-// next/font needs literal options, so the subsets repeat.
-export const display = Cormorant_Garamond({
-    subsets: ['latin', 'cyrillic'],
-    weight: ['400', '500'],
-    style: ['normal', 'italic'],
+// The font files live in the repo (OFL, Latin + Cyrillic), so a build never waits on Google Fonts (#53).
+export const display = localFont({
+    src: [
+        { path: './fonts/CormorantGaramond-Variable.woff2', weight: '400 500', style: 'normal' },
+        { path: './fonts/CormorantGaramond-Italic-Variable.woff2', weight: '400 500', style: 'italic' }
+    ],
     display: 'swap',
     variable: '--f-display'
 });
-export const body = Sofia_Sans({ subsets: ['latin', 'cyrillic'], weight: ['300', '400', '500', '600'], display: 'swap', variable: '--f-body' });
-export const mono = IBM_Plex_Mono({ subsets: ['latin', 'cyrillic'], weight: ['400', '500'], display: 'swap', variable: '--f-mono' });
+export const body = localFont({
+    src: [{ path: './fonts/SofiaSans-Variable.woff2', weight: '300 600', style: 'normal' }],
+    display: 'swap',
+    variable: '--f-body'
+});
+export const mono = localFont({
+    src: [
+        { path: './fonts/IBMPlexMono-Regular.woff2', weight: '400', style: 'normal' },
+        { path: './fonts/IBMPlexMono-Medium.woff2', weight: '500', style: 'normal' }
+    ],
+    display: 'swap',
+    variable: '--f-mono'
+});

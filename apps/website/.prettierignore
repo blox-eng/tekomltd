@@ -1,3 +1,6 @@
 .next
 public/media
 next-env.d.ts
+.cache
+public/_img
+worker/redirects.json

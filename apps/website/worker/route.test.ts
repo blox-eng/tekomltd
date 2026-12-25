@@ -82,8 +82,11 @@ describe('route', () => {
         expect(at(path)).toMatchObject({ notFound });
     });
 
-    it.each(['//evil.example/', '//evil.example//', '/bg//evil.example', '/bg//evil.example/', '/\\evil.example/'])('never sends %s to another site', (path) => {
-        const r = at(path);
-        if (r.kind === 'redirect') expect(new URL(r.to, 'https://tekomltd.com').origin).toBe('https://tekomltd.com');
-    });
+    it.each(['//evil.example/', '//evil.example//', '/bg//evil.example', '/bg//evil.example/', '/\\evil.example/'])(
+        'never sends %s to another site',
+        (path) => {
+            const r = at(path);
+            if (r.kind === 'redirect') expect(new URL(r.to, 'https://tekomltd.com').origin).toBe('https://tekomltd.com');
+        }
+    );
 });

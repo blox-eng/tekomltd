@@ -3,10 +3,7 @@ import { DEFAULT_LOCALE, LOCALES, type Locale } from '@tekom/i18n';
 
 export type Redirect = { source: string; destination: string; statusCode: number };
 export type Table = readonly { pattern: RegExp; destination: string }[];
-export type Route =
-    | { kind: 'gone' }
-    | { kind: 'redirect'; to: string; status: 301 | 307 | 308 }
-    | { kind: 'asset'; path: string; notFound: Locale };
+export type Route = { kind: 'gone' } | { kind: 'redirect'; to: string; status: 301 | 307 | 308 } | { kind: 'asset'; path: string; notFound: Locale };
 
 /** WordPress admin addresses are gone for good. Nothing else under /wp-* is answered here. */
 const GONE = /^\/(wp-admin(\/|$)|wp-login\.php$|xmlrpc\.php$)/;
@@ -15,8 +12,7 @@ const FILE = /^\/(_next|_img|og)\/|\.[a-z0-9]+$/i;
 const PREFIXED = LOCALES.filter((l) => l !== DEFAULT_LOCALE);
 
 /** Next's redirect syntax: sources are path-to-regexp patterns, matched without case and with an optional trailing slash. */
-export const compile = (redirects: readonly Redirect[]): Table =>
-    redirects.map(({ source, destination }) => ({ pattern: pathToRegexp(source), destination }));
+export const compile = (redirects: readonly Redirect[]): Table => redirects.map(({ source, destination }) => ({ pattern: pathToRegexp(source), destination }));
 
 /** A path on this site: `//host` would send the browser to another one. */
 const local = (path: string) => '/' + path.replace(/^\/+/, '');

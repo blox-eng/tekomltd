@@ -7,7 +7,7 @@ const table = compile([
     { source: `/${encodeURIComponent('за-нас')}`, destination: '/about', statusCode: 301 },
     { source: '/wp-content/uploads/old.pdf', destination: '/projects', statusCode: 301 }
 ]);
-const at = (path: string) => route(new URL(path, 'https://tekomltd.com'), table);
+const at = (path: string) => route(new URL(`https://tekomltd.com${path}`), table);
 
 describe('route', () => {
     it.each(['/wp-admin', '/wp-admin/', '/wp-admin/x', '/wp-login.php', '/xmlrpc.php'])('%s is gone', (path) => {
@@ -80,5 +80,10 @@ describe('route', () => {
         ['/english', 'bg']
     ])('answers a missing %s in %s', (path, notFound) => {
         expect(at(path)).toMatchObject({ notFound });
+    });
+
+    it.each(['//evil.example/', '//evil.example//', '/bg//evil.example', '/bg//evil.example/', '/\\evil.example/'])('never sends %s to another site', (path) => {
+        const r = at(path);
+        if (r.kind === 'redirect') expect(new URL(r.to, 'https://tekomltd.com').origin).toBe('https://tekomltd.com');
     });
 });

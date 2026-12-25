@@ -1,7 +1,7 @@
 Spec: GitHub issue #49, "Move tekomltd.com from Netlify to Cloudflare Workers, before the DNS cutover"
 Spec approved: 2026-12-25
 Test command: pnpm test && pnpm build && pnpm --filter @tekom/tests test:e2e
-Plan approved: no
+Plan approved: 2026-12-25 by the owner
 Next: builder:build
 
 # The site runs on Cloudflare Workers as static files behind one small Worker
@@ -255,3 +255,7 @@ Second read, left for the owner (not fixed, because a fix would get no reader). 
 - Nit: in Task 2's test, resolve `CONTENT_ROOT` from `apps/website` (`../../tests/fixtures/content`).
 - Nit: Task 3's three-browser check runs on `next start`, which serves `public/_img`.
 - Nit: Task 6's done-when waits for the owner's secrets.
+
+## Changes during build
+
+- 2026-12-25: the owner approved the plan and the second-read rulings above as proposed. The owner also approved the legal pages naming Cloudflare in this change. The build applies each ruling.

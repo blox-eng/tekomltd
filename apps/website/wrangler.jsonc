@@ -1,0 +1,15 @@
+{
+    "$schema": "node_modules/wrangler/config-schema.json",
+    "name": "tekomltd",
+    "main": "worker/index.ts",
+    "compatibility_date": "2026-12-25",
+    // The static export of `next build`. The Worker runs first, so every request passes through worker/index.ts.
+    "assets": {
+        "directory": "out",
+        "binding": "ASSETS",
+        "run_worker_first": true,
+        // trailingSlash is false: /en/projects is out/en/projects.html, and no address ever gains a slash.
+        "html_handling": "drop-trailing-slash",
+        "not_found_handling": "none"
+    }
+}

@@ -33,6 +33,39 @@ for (const [from, to] of redirects) {
     });
 }
 
+test('every old file address of the url map redirects permanently to its new file', async ({ request }) => {
+    const answers = await Promise.all(fileRedirects.map(async ([from, to]) => ({ from, to, res: await get(request, encodeURI(from)) })));
+    for (const { from, to, res } of answers) {
+        expect(res.status(), from).toBe(301);
+        expect(new URL(res.headers().location!, 'http://x').pathname, from).toBe(encodeURI(to));
+    }
+});
+
+test('the Bulgarian prefix redirects to the address without it', async ({ request }) => {
+    for (const [from, to] of [
+        ['/bg', '/'],
+        ['/bg/projects', '/projects']
+    ]) {
+        const res = await get(request, from);
+        expect(res.status(), from).toBe(307);
+        expect(new URL(res.headers().location!, 'http://x').pathname, from).toBe(to);
+    }
+});
+
+test('a missing page answers 404 in the language of its address', async ({ request }) => {
+    for (const [path, lang] of [
+        ['/nope', 'bg'],
+        ['/projects/nope', 'bg'],
+        ['/en/nope', 'en'],
+        ['/de/projects/nope', 'de'],
+        ['/en/not-found', 'en']
+    ]) {
+        const res = await get(request, path);
+        expect(res.status(), path).toBe(404);
+        expect(await res.text(), path).toContain(`<html lang="${lang}"`);
+    }
+});
+
 test('a trailing-slash WordPress URL ends on the new page', async ({ request }) => {
     for (const from of ['/about/', '/company/about-us/']) {
         const res = await request.get(from);
@@ -47,7 +80,7 @@ test('an old address keeps its query string, so campaign tags survive the redire
 });
 
 test('WordPress admin addresses answer 410', async ({ request }) => {
-    for (const path of ['/wp-login.php', '/xmlrpc.php', '/wp-admin', '/wp-admin/admin-ajax.php']) {
+    for (const path of ['/wp-login.php', '/xmlrpc.php', '/wp-admin', '/wp-admin/', '/wp-admin/admin-ajax.php']) {
         expect((await get(request, path)).status(), path).toBe(410);
     }
 });

@@ -6,8 +6,10 @@
     "scripts": {
         "dev": "next dev --port 3000",
         "build": "next build",
+        "postbuild": "rm -rf out/*/projects/_",
         "start": "next start",
         "lint": "prettier --check .",
+        "pretypecheck": "pnpm redirects",
         "typecheck": "tsc --noEmit",
         "test": "vitest run --passWithNoTests",
         "content:check": "tsx src/content/check.ts",
@@ -37,7 +39,8 @@
         "tsx": "^4.23.15",
         "turndown": "^7.2.4",
         "typescript": "^5.9.3",
-        "vitest": "^2.1.9"
+        "vitest": "^2.1.9",
+        "wrangler": "^4.177.0"
     },
     "dependencies": {
         "@tekom/i18n": "workspace:*",

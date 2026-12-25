@@ -51,3 +51,5 @@ apps/website/public/og/
 apps/website/worker/redirects.json
 # cut from public/media by apps/website/scripts/resize-images.ts
 apps/website/public/_img/
+# wrangler dev state
+.wrangler/

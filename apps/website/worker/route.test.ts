@@ -46,6 +46,19 @@ describe('route', () => {
     );
 
     it.each([
+        ['/index.txt?_rsc=a1', '/bg.txt'],
+        ['/projects.txt?_rsc=a1', '/bg/projects.txt'],
+        ['/projects/river-house.txt?_rsc=a1', '/bg/projects/river-house.txt'],
+        ['/en/projects.txt?_rsc=a1', '/en/projects.txt'],
+        ['/en.txt?_rsc=a1', '/en.txt'],
+        ['/de.txt?_rsc=a1', '/de.txt'],
+        ['/bg.txt?_rsc=a1', '/bg.txt'],
+        ['/robots.txt', '/robots.txt']
+    ])('serves the page data that the client router asks for at %s from %s', (path, asset) => {
+        expect(at(path)).toMatchObject({ kind: 'asset', path: asset });
+    });
+
+    it.each([
         ['/about/', '/about'],
         ['/en/projects/', '/en/projects'],
         ['/about/?a=1', '/about?a=1'],

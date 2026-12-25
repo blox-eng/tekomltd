@@ -4,3 +4,5 @@ next-env.d.ts
 .cache
 public/_img
 worker/redirects.json
+out
+.wrangler

@@ -259,3 +259,12 @@ Second read, left for the owner (not fixed, because a fix would get no reader). 
 ## Changes during build
 
 - 2026-12-25: the owner approved the plan and the second-read rulings above as proposed. The owner also approved the legal pages naming Cloudflare in this change. The build applies each ruling.
+- Task 1: `route.ts` also exports `compile(table)`, so the Worker compiles the table once at start. path-to-regexp 6 refuses `decode: false`, so each source compiles to a plain RegExp.
+- Task 1, after a security review: a redirect that the Worker builds itself starts with exactly one slash. `//host/` and `/bg//host` had sent the browser to another site.
+- Task 3: the image manifest lives in `.cache/image-widths.json` and reaches the loader through `env.IMAGE_WIDTHS` in `next.config.ts`, because CI typechecks before it builds. The loader tests are `image-ladder.test.ts`. The script compares a content hash, not a file time, so a CI cache works. It deletes the files of a photo that is gone, so a draft never ships from the cache. Widths stop at 1600, the top of the ladder.
+- Task 4: `html_handling` is `drop-trailing-slash`, which matches `trailingSlash: false`. `auto-trailing-slash` could add a slash to an address.
+- Task 4: the client router asks for a Bulgarian page's data at `/<address>.txt?_rsc=…` and `/index.txt`. The route sends those to the `/bg` files. Found by the smoke test.
+- Task 4: Next's export refuses an empty `generateStaticParams` (E87). The real content has no unit pages yet, so the unit route has one placeholder (`/bg/projects/_/_`), and `postbuild` deletes it.
+- Task 4: `tracing.test.ts` guarded the server function's file list. A static export has none, so `export.test.ts` now guards `output: 'export'`.
+- Task 4: `pretypecheck` writes `worker/redirects.json`, because CI typechecks before it builds.
+- Found during the build: #67 (a date-dependent content test, fixed on this branch) and #68 (flaky rail tests, on main too: 13 of 55 runs fail there, 3 of 50 here).

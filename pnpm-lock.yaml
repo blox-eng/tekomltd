@@ -64,9 +64,6 @@ importers:
         specifier: ^4.6.7
         version: 4.6.7
     devDependencies:
-      '@netlify/plugin-nextjs':
-        specifier: ^5.16.2
-        version: 5.16.2
       '@types/node':
         specifier: ^22.20.5
         version: 22.20.5
@@ -762,10 +759,6 @@ packages:
     engines: {node: ^22.20 || ^24.12 || >=25}
     cpu: [x64]
     os: [linux]
-
-  '@netlify/plugin-nextjs@5.16.2':
-    resolution: {integrity: sha512-bjB7UsijeAbWFceYeDOHG9vnRQ+AQGCn3198OB0ctXI43W4VXm7rG155dBaX9kpJyRf5zrcf321I1ZpWwi/neg==}
-    engines: {node: '>=18.0.0'}
 
   '@next/env@15.5.27':
     resolution: {integrity: sha512-WC5hvVqiuFOcRyz6gKPeJkiVvSMf3scNeAV49CdWtVqxmUlzh8UKR6YHt9yiNkh8LngtzqSlVz07/Ma3ZAzchA==}
@@ -3736,8 +3729,6 @@ snapshots:
 
   '@napi-rs/lzma-linux-x64-gnu@1.5.1':
     optional: true
-
-  '@netlify/plugin-nextjs@5.16.2': {}
 
   '@next/env@15.5.27': {}
 

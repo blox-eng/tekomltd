@@ -1,7 +1,7 @@
 import { defineConfig, devices } from '@playwright/test';
 
 const SITE_URL = process.env.SITE_URL;
-if (!SITE_URL) throw new Error('Set SITE_URL, for example SITE_URL=https://tekomltd-website.netlify.app');
+if (!SITE_URL) throw new Error('Set SITE_URL, for example SITE_URL=https://tekomltd.example.workers.dev');
 
 // Runs against a site that is already up: no local server is started.
 export default defineConfig({

@@ -18,7 +18,7 @@ export const stagesOf = (progress: Progress): Stage[] => progress.stages ?? DEFA
 
 export const stageState = (stage: Stage): StageState => (stage.done ? 'done' : stage.started ? 'active' : 'next');
 
-/** Today in Sofia as `YYYY-MM-DD`, wherever the build runs (CI and Netlify run in UTC). */
+/** Today in Sofia as `YYYY-MM-DD`, wherever the build runs (CI and Cloudflare run in UTC). */
 export const sofiaToday = (now: Date = new Date()) => new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Sofia' }).format(now);
 
 export function parseQuarter(expected: string): { year: number; quarter: 1 | 2 | 3 | 4 } {

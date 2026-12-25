@@ -1,6 +1,6 @@
 ---
 title: Cookies
-updated: 2026-10-14
+updated: 2026-12-26
 reviewed: false
 ---
 
@@ -18,7 +18,7 @@ The site stores only one thing: your choice of light or dark theme, if you made 
 
 ## Hosting
 
-The site is hosted by Netlify. Netlify processes the technical data of every request (for example the IP address), as described in the [Privacy policy](/en/privacy). Netlify sets no cookies on visitors of the site.
+The site is hosted by Cloudflare. Cloudflare processes the technical data of every request (for example the IP address), as described in the [Privacy policy](/en/privacy). Cloudflare sets no cookies on visitors of the site.
 
 ## Questions
 

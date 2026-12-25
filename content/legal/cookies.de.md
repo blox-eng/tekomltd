@@ -1,6 +1,6 @@
 ---
 title: Cookies
-updated: 2026-10-14
+updated: 2026-12-26
 reviewed: false
 ---
 
@@ -18,7 +18,7 @@ Die Website speichert nur eines: Ihre Wahl zwischen hellem und dunklem Design, f
 
 ## Hosting
 
-Die Website wird von Netlify gehostet. Netlify verarbeitet die technischen Daten jeder Anfrage (zum Beispiel die IP-Adresse), wie in der [Datenschutzerklärung](/de/privacy) beschrieben. Netlify setzt bei den Besuchern der Website keine Cookies.
+Die Website wird von Cloudflare gehostet. Cloudflare verarbeitet die technischen Daten jeder Anfrage (zum Beispiel die IP-Adresse), wie in der [Datenschutzerklärung](/de/privacy) beschrieben. Cloudflare setzt bei den Besuchern der Website keine Cookies.
 
 ## Fragen
 

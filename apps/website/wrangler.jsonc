@@ -8,7 +8,7 @@
     "assets": {
         "directory": "out",
         "binding": "ASSETS",
-        "run_worker_first": ["/*", "!/_next/static/*", "!/og/*", "!/_img/*", "!/media/*"],
+        "run_worker_first": ["/*", "!/_next/static/*", "!/og/*", "!/_img/*"],
         // trailingSlash is false: /en/projects is out/en/projects.html, and no address ever gains a slash.
         "html_handling": "drop-trailing-slash",
         "not_found_handling": "none"

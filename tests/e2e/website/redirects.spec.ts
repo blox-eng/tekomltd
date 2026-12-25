@@ -58,7 +58,8 @@ test('a missing page answers 404 in the language of its address', async ({ reque
         ['/projects/nope', 'bg'],
         ['/en/nope', 'en'],
         ['/de/projects/nope', 'de'],
-        ['/en/not-found', 'en']
+        ['/en/not-found', 'en'],
+        ['/media/nope.pdf', 'bg']
     ]) {
         const res = await get(request, path);
         expect(res.status(), path).toBe(404);

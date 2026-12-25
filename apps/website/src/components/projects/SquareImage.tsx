@@ -3,17 +3,14 @@ import { OBJECT_POSITION, squareSources } from './square';
 
 type Props = { image: ProjectImg; sizes: string; eager?: boolean };
 
-/** Netlify sets NETLIFY=true while it builds; elsewhere (dev, e2e) the browser crops the original file. */
-const CDN = process.env.NETLIFY === 'true';
-
-/** A 1:1 thumbnail: the CDN serves a square crop, and CSS keeps the box square either way. */
+/** A 1:1 thumbnail: a square crop that the build cut, in a box that CSS keeps square. */
 export function SquareImage({ image, sizes, eager = false }: Props) {
-    const { src, srcSet, side } = squareSources(image, CDN);
+    const { src, srcSet, side } = squareSources(image);
     return (
         <img
             src={src}
             srcSet={srcSet}
-            sizes={srcSet && sizes}
+            sizes={sizes}
             width={side}
             height={side}
             alt={image.alt}

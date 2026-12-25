@@ -49,3 +49,5 @@ apps/website/public/og/
 *.DWG
 # written from content/ by apps/website/scripts/redirects.ts
 apps/website/worker/redirects.json
+# cut from public/media by apps/website/scripts/resize-images.ts
+apps/website/public/_img/

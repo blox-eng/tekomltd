@@ -15,9 +15,10 @@
         "blueprint": "tsx scripts/blueprint.ts",
         "sync-media": "tsx scripts/sync-media.ts",
         "share-images": "tsx scripts/share-images.ts",
+        "resize-images": "tsx scripts/resize-images.ts",
         "redirects": "tsx scripts/redirects.ts",
-        "prebuild": "pnpm sync-media && pnpm share-images && pnpm redirects",
-        "predev": "pnpm sync-media",
+        "prebuild": "pnpm sync-media && pnpm share-images && pnpm resize-images && pnpm redirects",
+        "predev": "pnpm sync-media && pnpm resize-images",
         "import:wp": "tsx scripts/import-wordpress.ts",
         "seed:mockup": "tsx scripts/seed-from-mockup.ts"
     },

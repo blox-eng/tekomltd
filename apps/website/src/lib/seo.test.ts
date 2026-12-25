@@ -70,21 +70,14 @@ describe('fallback locales', () => {
 });
 
 describe('siteUrlFrom', () => {
-    it('prefers SITE_URL and drops a trailing slash', () => {
-        expect(siteUrlFrom({ SITE_URL: 'https://tekomltd.com/', CONTEXT: 'production', URL: 'https://x.netlify.app' })).toBe('https://tekomltd.com');
+    it('takes SITE_URL and drops a trailing slash', () => {
+        expect(siteUrlFrom({ SITE_URL: 'https://tekomltd.com/' })).toBe('https://tekomltd.com');
     });
-    it('uses the Netlify site URL in production', () => {
-        expect(siteUrlFrom({ CONTEXT: 'production', URL: 'https://x.netlify.app', DEPLOY_PRIME_URL: 'https://main--x.netlify.app' })).toBe(
-            'https://x.netlify.app'
-        );
-    });
-    it('uses the deploy URL on a preview, so its links and share images point at the preview', () => {
-        expect(siteUrlFrom({ CONTEXT: 'deploy-preview', URL: 'https://x.netlify.app', DEPLOY_PRIME_URL: 'https://deploy-preview-7--x.netlify.app' })).toBe(
-            'https://deploy-preview-7--x.netlify.app'
-        );
-    });
-    it('falls back to tekomltd.com off Netlify', () => {
+    it('falls back to tekomltd.com', () => {
         expect(siteUrlFrom({})).toBe('https://tekomltd.com');
+    });
+    it('ignores the address variables of other hosts', () => {
+        expect(siteUrlFrom({ CONTEXT: 'production', URL: 'https://x.example', DEPLOY_PRIME_URL: 'https://y.example' })).toBe('https://tekomltd.com');
     });
 });
 

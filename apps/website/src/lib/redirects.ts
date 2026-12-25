@@ -7,7 +7,7 @@ type ServiceIdentity = { slug: string; oldPaths: readonly string[] };
 type Pair = readonly [from: string, to: string];
 
 /** Percent-encode each segment the way browsers request it, and escape what path-to-regexp treats as syntax. */
-const encodePath = (path: string) =>
+export const encodePath = (path: string) =>
     path
         .split('/')
         .map((segment) => encodeURIComponent(segment).replace(/[()*+?:{}]/g, '\\$&'))

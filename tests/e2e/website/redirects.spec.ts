@@ -130,3 +130,14 @@ test('the home page carries the Bulgarian description, and /en none', async ({ p
     await page.goto('/en');
     await expect(page.locator('meta[name="description"]')).toHaveCount(0);
 });
+
+test('scripts and share pictures, whose names change with their content, are cached for a year', async ({ request }) => {
+    const html = await (await request.get('/en/projects/river-house')).text();
+    const chunk = html.match(/\/_next\/static\/[^"]+\.js/)![0];
+    const share = html.match(/\/og\/[0-9a-f]{12}\.jpg/)![0];
+    for (const path of [chunk, share]) {
+        const res = await request.get(path);
+        expect(res.status(), path).toBe(200);
+        expect(res.headers()['cache-control'], path).toBe('public, max-age=31536000, immutable');
+    }
+});

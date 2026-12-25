@@ -1,0 +1,6 @@
+# Read by Cloudflare's static assets. These names change whenever their content does, so a browser keeps them for a year.
+# /_img and /media keep their names when a photo is replaced, so they revalidate.
+/_next/static/*
+  Cache-Control: public, max-age=31536000, immutable
+/og/*
+  Cache-Control: public, max-age=31536000, immutable

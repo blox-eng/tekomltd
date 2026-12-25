@@ -18,7 +18,7 @@ The build (`prebuild`) copies the media from `content/`, renders the share image
 
 There are no deploy previews. CI builds every pull request and runs the full e2e suite through the Worker (`wrangler dev`). After the merge, the live site has the change in about 3 minutes.
 
-The nightly run keeps the ages and years on the site right: they count from the day of the build, so they roll over on 1 January without a merge.
+The nightly run keeps the ages and years on the site right: they count from the day of the build, so they roll over on 1 January without a merge. GitHub turns off the schedule of a public repository after 60 days with no commit, and emails the owner. Then turn it on again: GitHub → Actions → Deploy → Enable workflow.
 
 ### Deploy again by hand
 
@@ -55,6 +55,9 @@ tekomltd.com is now served by SuperHosting (WordPress). A Worker can only serve 
 5. Cloudflare → Workers & Pages → `tekomltd` → Settings → Domains & Routes → add the custom domains `tekomltd.com` and `www.tekomltd.com`. Then add a redirect rule: `www.tekomltd.com/*` → `https://tekomltd.com/$1`, status 301. HTTPS certificates are automatic.
 6. Check `https://tekomltd.com`, `https://www.tekomltd.com` (must redirect to the apex), an old WordPress address (must redirect, see `design/wordpress-snapshot/url-map.json`), and send a test e-mail to `info@tekomltd.com`.
 7. Keep the SuperHosting account for at least a week as a fallback.
+8. Change step 5 of `CONTENT.md` (bg and en): editors now check tekomltd.com itself, not the demo address.
+
+The cookie pages say that Cloudflare sets no cookies. That holds while the zone's Bot Fight Mode, challenges and rate-limiting rules stay off: these set `__cf_bm`, `cf_clearance` or `_cfuvid`. Before you turn one on, change `content/legal/cookies.*` in all three languages.
 
 ## 4. Go-live checklist
 
@@ -66,5 +69,6 @@ tekomltd.com is now served by SuperHosting (WordPress). A Worker can only serve 
 - [ ] Founding year: `founded` in `content/settings.yaml` says 1991, `content/pages/about.bg.md` says 1993. Decide and make them agree.
 - [ ] Contact details (`content/settings.yaml`): phones, e-mail, address, opening hours correct.
 - [ ] Smoke test passes against the production URL.
+- [ ] Bot Fight Mode, challenges and rate-limiting rules are off, or the cookie pages name their cookies (section 3).
 - [ ] DNS moved (section 3); apex and `www` work with HTTPS; `www` redirects to the apex; mail still works.
 - [ ] Uptime Kuma monitor added for `https://tekomltd.com` (HTTP 200, keyword check on the home page).

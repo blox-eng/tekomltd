@@ -14,7 +14,7 @@
 2. Направете промяната.
 3. Натиснете **Commit changes…**, изберете **Create a new branch for this commit and start a pull request**, после **Propose changes** и **Create pull request**.
 4. Изчакайте зелената отметка ✓ под pull request-а (вижте по-долу) и кажете на разработчика. Той натиска **Merge** и промяната отива на живо.
-5. Около 3 минути след Merge отворете tekomltd.com и проверете променените страници, и на телефон. Ако нещо не е наред, кажете на разработчика: той го поправя или връща предишната версия.
+5. Около 3 минути след Merge отворете сайта и проверете променените страници, и на телефон. Докато tekomltd.com още показва стария сайт, отворете демо адреса, който разработчикът Ви е дал. Ако нещо не е наред, кажете на разработчика: той го поправя или връща предишната версия.
 
 Нищо не се публикува, докато разработчикът не натисне Merge.
 
@@ -434,7 +434,7 @@ Everything visible on the site (texts, projects, photos, PDFs) lives in the `con
 2. Make the change.
 3. Click **Commit changes…**, choose **Create a new branch for this commit and start a pull request**, then **Propose changes** and **Create pull request**.
 4. Wait for the green ✓ under the pull request (see below), then tell the developer. They click **Merge** and the change goes live.
-5. About 3 minutes after the merge, open tekomltd.com and check the changed pages, on a phone too. If something is wrong, tell the developer: they fix it or bring back the previous version.
+5. About 3 minutes after the merge, open the site and check the changed pages, on a phone too. While tekomltd.com still shows the old site, open the demo address that the developer gave you. If something is wrong, tell the developer: they fix it or bring back the previous version.
 
 Nothing is published until a developer clicks Merge.
 

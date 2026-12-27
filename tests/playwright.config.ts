@@ -26,10 +26,10 @@ export default defineConfig({
         { name: 'firefox', use: { ...devices['Desktop Firefox'] }, testMatch: /thumbnails\.spec\.ts/ },
         { name: 'webkit', use: { ...devices['Desktop Safari'] }, testMatch: /thumbnails\.spec\.ts/ }
     ],
-    // Builds and serves the fixture content in production mode: the site is static, so the e2e run tests what ships.
+    // Builds the fixture content and serves it through the Worker, as Cloudflare does: the e2e run tests what ships.
     // A server that is already running may serve other content, so it is never reused.
     webServer: {
-        command: `pnpm --filter @tekom/website build && pnpm --filter @tekom/website start --port ${new URL(BASE_URL).port || 3000}`,
+        command: `pnpm --filter @tekom/website build && pnpm --filter @tekom/website exec wrangler dev --port ${new URL(BASE_URL).port || 3000}`,
         url: BASE_URL,
         reuseExistingServer: false,
         cwd: '..',

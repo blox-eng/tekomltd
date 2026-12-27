@@ -33,6 +33,40 @@ for (const [from, to] of redirects) {
     });
 }
 
+test('every old file address of the url map redirects permanently to its new file', async ({ request }) => {
+    const answers = await Promise.all(fileRedirects.map(async ([from, to]) => ({ from, to, res: await get(request, encodeURI(from)) })));
+    for (const { from, to, res } of answers) {
+        expect(res.status(), from).toBe(301);
+        expect(new URL(res.headers().location!, 'http://x').pathname, from).toBe(encodeURI(to));
+    }
+});
+
+test('the Bulgarian prefix redirects to the address without it', async ({ request }) => {
+    for (const [from, to] of [
+        ['/bg', '/'],
+        ['/bg/projects', '/projects']
+    ]) {
+        const res = await get(request, from);
+        expect(res.status(), from).toBe(307);
+        expect(new URL(res.headers().location!, 'http://x').pathname, from).toBe(to);
+    }
+});
+
+test('a missing page answers 404 in the language of its address', async ({ request }) => {
+    for (const [path, lang] of [
+        ['/nope', 'bg'],
+        ['/projects/nope', 'bg'],
+        ['/en/nope', 'en'],
+        ['/de/projects/nope', 'de'],
+        ['/en/not-found', 'en'],
+        ['/media/nope.pdf', 'bg']
+    ]) {
+        const res = await get(request, path);
+        expect(res.status(), path).toBe(404);
+        expect(await res.text(), path).toContain(`<html lang="${lang}"`);
+    }
+});
+
 test('a trailing-slash WordPress URL ends on the new page', async ({ request }) => {
     for (const from of ['/about/', '/company/about-us/']) {
         const res = await request.get(from);
@@ -47,7 +81,7 @@ test('an old address keeps its query string, so campaign tags survive the redire
 });
 
 test('WordPress admin addresses answer 410', async ({ request }) => {
-    for (const path of ['/wp-login.php', '/xmlrpc.php', '/wp-admin', '/wp-admin/admin-ajax.php']) {
+    for (const path of ['/wp-login.php', '/xmlrpc.php', '/wp-admin', '/wp-admin/', '/wp-admin/admin-ajax.php']) {
         expect((await get(request, path)).status(), path).toBe(410);
     }
 });
@@ -96,4 +130,15 @@ test('the home page carries the Bulgarian description, and /en none', async ({ p
     await expect(page.locator('meta[name="description"]')).toHaveAttribute('content', 'Тестово описание на началната страница.');
     await page.goto('/en');
     await expect(page.locator('meta[name="description"]')).toHaveCount(0);
+});
+
+test('scripts and share pictures, whose names change with their content, are cached for a year', async ({ request }) => {
+    const html = await (await request.get('/en/projects/river-house')).text();
+    const chunk = html.match(/\/_next\/static\/[^"]+\.js/)![0];
+    const share = html.match(/\/og\/[0-9a-f]{12}\.jpg/)![0];
+    for (const path of [chunk, share]) {
+        const res = await request.get(path);
+        expect(res.status(), path).toBe(200);
+        expect(res.headers()['cache-control'], path).toBe('public, max-age=31536000, immutable');
+    }
 });

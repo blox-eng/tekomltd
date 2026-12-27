@@ -7,7 +7,7 @@ type ServiceIdentity = { slug: string; oldPaths: readonly string[] };
 type Pair = readonly [from: string, to: string];
 
 /** Percent-encode each segment the way browsers request it, and escape what path-to-regexp treats as syntax. */
-const encodePath = (path: string) =>
+export const encodePath = (path: string) =>
     path
         .split('/')
         .map((segment) => encodeURIComponent(segment).replace(/[()*+?:{}]/g, '\\$&'))
@@ -63,11 +63,3 @@ export function buildRedirects(
     const seen = new Set<string>();
     return redirects.filter(({ source }) => !seen.has(source) && seen.add(source));
 }
-
-/**
- * The redirects with a fixed source path and no file extension, as [source, destination] pairs for the middleware.
- * On Netlify the middleware runs first, at the edge, and a one-segment address such as /privacy-policy never
- * reaches Next's own redirects (#39); answering these in the middleware works everywhere.
- */
-export const exactPageRedirects = (redirects: readonly Redirect[]): [string, string][] =>
-    redirects.filter(({ source }) => !source.includes(':') && !/\.[a-z0-9]+$/i.test(source)).map(({ source, destination }) => [source, destination]);

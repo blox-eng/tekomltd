@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
-import { LOCALES, type Locale } from '@tekom/i18n';
+import { DEFAULT_LOCALE, LOCALES, type Locale } from '@tekom/i18n';
 import { JsonLd } from '@/components/JsonLd';
 import { FloorPlan } from '@/components/sales/FloorPlan';
 import { floorId } from '@/components/sales/Sales';
@@ -18,13 +18,17 @@ import { fallbackLocalesOf } from '@/lib/fallbacks';
 import { pageMetadata, urlFor } from '@/lib/seo';
 import { projectPhoto, shareImage } from '@/lib/share';
 
-// Unknown or upper-case codes render on demand and call notFound(); see the project page for why this is not `false`.
-export const dynamicParams = true;
+// Every page is built ahead; the Worker answers any other address with the 404 page. The nightly deploy keeps the ages right.
+export const dynamicParams = false;
 
 type Params = { locale: Locale; slug: string; unit: string };
 
+/** Next's export refuses an empty list (E87). Before the first unit is on sale, one placeholder renders the 404 and links nowhere. */
+const PLACEHOLDER: Params = { locale: DEFAULT_LOCALE, slug: '_', unit: '_' };
+
 export function generateStaticParams(): Params[] {
-    return LOCALES.flatMap((locale) => allUnitSlugs().map(({ slug, unit }) => ({ locale, slug, unit })));
+    const units = LOCALES.flatMap((locale) => allUnitSlugs().map(({ slug, unit }) => ({ locale, slug, unit })));
+    return units.length > 0 ? units : [PLACEHOLDER];
 }
 
 function find(slug: string, unitSlug: string, locale: Locale) {

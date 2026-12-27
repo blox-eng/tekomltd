@@ -6,15 +6,15 @@
 
 # Български
 
-Всичко, което се вижда на сайта (текстове, проекти, снимки, PDF-и), е в папката `content/`. Не е нужно да пишете код. Променяте файл в GitHub, предлагате промяната („pull request“), гледате как изглежда на тестов адрес и разработчикът я публикува.
+Всичко, което се вижда на сайта (текстове, проекти, снимки, PDF-и), е в папката `content/`. Не е нужно да пишете код. Променяте файл в GitHub, предлагате промяната („pull request“) и разработчикът я публикува.
 
 ## Как работи промяната (общо)
 
 1. Отворете файла в GitHub и натиснете молива **Edit** (или **Add file → Upload files** за снимки и PDF).
 2. Направете промяната.
 3. Натиснете **Commit changes…**, изберете **Create a new branch for this commit and start a pull request**, после **Propose changes** и **Create pull request**.
-4. След 1-2 минути в pull request-а се появява коментар от Netlify с връзка **Deploy Preview**. Отворете я: това е сайтът с Вашата промяна. Проверете страниците, и на телефон.
-5. Ако всичко е наред, кажете на разработчика. Той натиска **Merge** и промяната отива на живо. Ако нещо не е наред, редактирайте отново в същия pull request: прегледът се обновява сам.
+4. Изчакайте зелената отметка ✓ под pull request-а (вижте по-долу) и кажете на разработчика. Той натиска **Merge** и промяната отива на живо.
+5. Около 3 минути след Merge отворете сайта и проверете променените страници, и на телефон. Докато tekomltd.com още показва стария сайт, отворете демо адреса, който разработчикът Ви е дал. Ако нещо не е наред, кажете на разработчика: той го поправя или връща предишната версия.
 
 Нищо не се публикува, докато разработчикът не натисне Merge.
 
@@ -420,21 +420,21 @@ cta:                                   # бутон, по желание
 
 ## Преди да изпратите
 
-Всеки pull request има малък списък (шаблон): прегледан ли е Deploy Preview, зелена ли е проверката, как изглеждат снимките на телефон. Отметнете го честно.
+Всеки pull request има малък списък (шаблон): зелена ли е проверката и ще проверите ли страниците на живия сайт след Merge, и на телефон. Отметнете го честно.
 
 ---
 
 # English
 
-Everything visible on the site (texts, projects, photos, PDFs) lives in the `content/` folder. You do not write code. You change a file on GitHub, propose the change (a "pull request"), look at it on a test address, and a developer publishes it.
+Everything visible on the site (texts, projects, photos, PDFs) lives in the `content/` folder. You do not write code. You change a file on GitHub, propose the change (a "pull request"), and a developer publishes it.
 
 ## How a change works
 
 1. Open the file on GitHub and click the pencil **Edit** (or **Add file → Upload files** for photos and PDFs).
 2. Make the change.
 3. Click **Commit changes…**, choose **Create a new branch for this commit and start a pull request**, then **Propose changes** and **Create pull request**.
-4. After 1-2 minutes Netlify posts a comment in the pull request with a **Deploy Preview** link. Open it: it is the site with your change. Check the pages, on a phone too.
-5. If it is right, tell the developer. They click **Merge** and the change goes live. If not, edit again in the same pull request: the preview updates by itself.
+4. Wait for the green ✓ under the pull request (see below), then tell the developer. They click **Merge** and the change goes live.
+5. About 3 minutes after the merge, open the site and check the changed pages, on a phone too. While tekomltd.com still shows the old site, open the demo address that the developer gave you. If something is wrong, tell the developer: they fix it or bring back the previous version.
 
 Nothing is published until a developer clicks Merge.
 
@@ -662,4 +662,4 @@ A building where we sell flats, garages, parking spaces, storage rooms or shops.
 
 ## Before you submit
 
-Every pull request has a short checklist (template): was the Deploy Preview opened, is the check green, how do the photos look on a phone. Tick it honestly.
+Every pull request has a short checklist (template): is the check green, and will you check the pages on the live site after the merge, on a phone too. Tick it honestly.

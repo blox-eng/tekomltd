@@ -13,6 +13,6 @@
         },
         "incremental": true
     },
-    "include": ["src", "scripts", "next-env.d.ts", "*.config.ts", ".next/types/**/*.ts"],
+    "include": ["src", "scripts", "worker", "next-env.d.ts", "*.config.ts", ".next/types/**/*.ts"],
     "exclude": ["node_modules"]
 }

@@ -4,6 +4,5 @@
 
 ## Проверка / Checklist
 
-- [ ] Отворих връзката към Netlify deploy preview и прегледах променените страници. / I opened the Netlify deploy preview link and checked the changed pages.
 - [ ] `content:check` е зелен (✓ в „Checks“ под това описание). / `content:check` is green (✓ under "Checks").
-- [ ] Снимките изглеждат добре на телефон. / The photos look right on a phone.
+- [ ] След сливането ще отворя променените страници на живия сайт, и на телефон (около 3 минути след сливането). / After the merge I will open the changed pages on the live site, also on a phone (about 3 minutes after the merge).

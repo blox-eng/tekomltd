@@ -12,9 +12,6 @@ import { getSettings } from '@/content/settings';
 import { pageMetadata } from '@/lib/seo';
 import { siteShareImage } from '@/lib/share';
 
-// Ages count from today, so the page is rebuilt daily and rolls over on 1 January without a deploy.
-export const revalidate = 86400;
-
 type Props = { params: Promise<{ locale: string }> };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {

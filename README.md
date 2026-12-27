@@ -1,6 +1,6 @@
 # tekomltd
 
-The website of ТЕКОМ ООД (tekomltd.com). A static Next.js site on one Netlify site. All content lives in `content/` (YAML, Markdown, images, PDFs) and changes through pull requests. `pnpm content:check` validates it.
+The website of ТЕКОМ ООД (tekomltd.com). A static Next.js site, served by one Cloudflare Worker. All content lives in `content/` (YAML, Markdown, images, PDFs) and changes through pull requests. `pnpm content:check` validates it.
 
 ## Run it
 
@@ -19,7 +19,7 @@ SITE_URL=http://localhost:3000 pnpm --filter @tekom/tests test:smoke  # smoke te
 ## Guides
 
 - [CONTENT.md](CONTENT.md): how Tekom staff change texts, projects, photos and PDFs with a pull request (Bulgarian, then English).
-- [DEPLOYMENT.md](DEPLOYMENT.md): Netlify setup, the DNS move and the go-live checklist.
+- [DEPLOYMENT.md](DEPLOYMENT.md): how a change goes live on Cloudflare, the DNS move and the go-live checklist.
 
 ## Layout
 
@@ -29,7 +29,7 @@ SITE_URL=http://localhost:3000 pnpm --filter @tekom/tests test:smoke  # smoke te
 | `packages/ui`, `packages/i18n`                              | Shared components and the bg/en/de catalogues.        |
 | `content/`                                                  | All site content.                                     |
 | `tests/`                                                    | Playwright end-to-end and smoke tests.                |
-| `netlify.toml`                                              | The Netlify build config.                             |
+| `apps/website/worker/`, `apps/website/wrangler.jsonc`       | The Worker in front of the static pages.              |
 | `DESIGN.md`                                                 | Design canon. Read before any visual decision.        |
 | `design/mockup/`                                            | The locked clickable mockup (`build.py` rebuilds it). |
 | `docs/superpowers/specs/2026-10-14-tekomltd-site-design.md` | The spec.                                             |

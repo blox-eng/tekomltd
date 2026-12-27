@@ -19,11 +19,8 @@ import { fallbackLocalesOf } from '@/lib/fallbacks';
 import { pageMetadata, projectDescription } from '@/lib/seo';
 import { projectPhoto, shareImage } from '@/lib/share';
 
-// Unknown slugs render on demand and call notFound(). With `false`, Netlify answers a rewritten Bulgarian path
-// (`/x` → `/bg/x`) with a 500 before Next's redirects run, so one-segment redirects and 404s break (#39).
-export const dynamicParams = true;
-// The age counts from today: rebuild daily so it rolls over on 1 January without a deploy.
-export const revalidate = 86400;
+// Every page is built ahead; the Worker answers any other address with the 404 page. The nightly deploy keeps the ages right.
+export const dynamicParams = false;
 
 type Params = { locale: Locale; slug: string };
 

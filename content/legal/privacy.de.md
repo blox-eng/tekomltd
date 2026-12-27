@@ -1,6 +1,6 @@
 ---
 title: Datenschutzerklärung
-updated: 2026-10-14
+updated: 2026-12-26
 reviewed: false
 ---
 
@@ -19,11 +19,11 @@ E-Mail für Fragen zu personenbezogenen Daten: [privacy@tekomltd.com](mailto:pri
 
 ## Daten beim Besuch der Website
 
-Die Website wird von Netlify, Inc. (USA) gehostet. Bei jedem Aufruf verarbeiten die Server von Netlify technische Daten, wie jeder Webserver: IP-Adresse, Datum und Uhrzeit, Adresse der aufgerufenen Seite, Browsertyp und Betriebssystem. Diese Daten sind nötig, um die Seite auszuliefern und die Website vor Missbrauch und Angriffen zu schützen.
+Die Website wird von Cloudflare, Inc. (USA) gehostet. Bei jedem Aufruf verarbeiten die Server von Cloudflare technische Daten, wie jeder Webserver: IP-Adresse, Datum und Uhrzeit, Adresse der aufgerufenen Seite, Browsertyp und Betriebssystem. Diese Daten sind nötig, um die Seite auszuliefern und die Website vor Missbrauch und Angriffen zu schützen.
 
 - Rechtsgrundlage: unser berechtigtes Interesse, die Website erreichbar und sicher zu halten (Art. 6 Abs. 1 lit. f der Datenschutz-Grundverordnung).
-- Speicherdauer: Netlify speichert diese Einträge für eine kurze, in seinen Bedingungen festgelegte Dauer. Danach löscht Netlify sie. Wir ordnen sie keinen bestimmten Personen zu.
-- Netlify ist der einzige Auftragsverarbeiter der Website. Netlify handelt in unserem Auftrag auf Grundlage eines Auftragsverarbeitungsvertrags. Die Übermittlung von Daten in die USA stützt sich auf die Standardvertragsklauseln der Europäischen Kommission und das EU-US Data Privacy Framework.
+- Speicherdauer: Cloudflare speichert diese Einträge für eine kurze, in seinen Bedingungen festgelegte Dauer. Danach löscht Cloudflare sie. Wir ordnen sie keinen bestimmten Personen zu.
+- Cloudflare ist der einzige Auftragsverarbeiter der Website. Cloudflare handelt in unserem Auftrag auf Grundlage eines Auftragsverarbeitungsvertrags. Die Übermittlung von Daten in die USA stützt sich auf die Standardvertragsklauseln der Europäischen Kommission und das EU-US Data Privacy Framework.
 
 ## Helles oder dunkles Design
 

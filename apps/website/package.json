@@ -6,8 +6,10 @@
     "scripts": {
         "dev": "next dev --port 3000",
         "build": "next build",
+        "postbuild": "rm -rf out/*/projects/_",
         "start": "next start",
         "lint": "prettier --check .",
+        "pretypecheck": "pnpm redirects",
         "typecheck": "tsc --noEmit",
         "test": "vitest run --passWithNoTests",
         "content:check": "tsx src/content/check.ts",
@@ -15,13 +17,14 @@
         "blueprint": "tsx scripts/blueprint.ts",
         "sync-media": "tsx scripts/sync-media.ts",
         "share-images": "tsx scripts/share-images.ts",
-        "prebuild": "pnpm sync-media && pnpm share-images",
-        "predev": "pnpm sync-media",
+        "resize-images": "tsx scripts/resize-images.ts",
+        "redirects": "tsx scripts/redirects.ts",
+        "prebuild": "pnpm sync-media && pnpm share-images && pnpm resize-images && pnpm redirects",
+        "predev": "pnpm sync-media && pnpm resize-images",
         "import:wp": "tsx scripts/import-wordpress.ts",
         "seed:mockup": "tsx scripts/seed-from-mockup.ts"
     },
     "devDependencies": {
-        "@netlify/plugin-nextjs": "^5.16.2",
         "@types/node": "^22.20.5",
         "@types/react": "^19.3.0",
         "@types/react-dom": "^19.3.0",
@@ -35,7 +38,8 @@
         "tsx": "^4.23.15",
         "turndown": "^7.2.4",
         "typescript": "^5.9.3",
-        "vitest": "^2.1.9"
+        "vitest": "^2.1.9",
+        "wrangler": "^4.177.0"
     },
     "dependencies": {
         "@tekom/i18n": "workspace:*",
@@ -44,6 +48,7 @@
         "image-size": "^2.0.4",
         "next": "^15.5.27",
         "next-intl": "^4.14.9",
+        "path-to-regexp": "^6.3.0",
         "react": "^19.3.0",
         "react-dom": "^19.3.0",
         "react-markdown": "^10.1.0",

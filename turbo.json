@@ -3,9 +3,9 @@
     "tasks": {
         "build": {
             "dependsOn": ["^build"],
-            "outputs": [".next/**", "!.next/cache/**", "dist/**"],
+            "outputs": [".next/**", "!.next/cache/**", "dist/**", "out/**", "worker/redirects.json", "public/_img/**", ".cache/**"],
             "inputs": ["$TURBO_DEFAULT$", "$TURBO_ROOT$/content/**", "$TURBO_ROOT$/design/wordpress-snapshot/url-map.json"],
-            "env": ["CONTENT_ROOT", "SITE_URL"]
+            "env": ["CONTENT_ROOT", "SITE_URL", "TZ"]
         },
         "dev": {
             "cache": false,

@@ -5,13 +5,9 @@ import type { ShareImage } from './share';
 
 type Env = Record<string, string | undefined>;
 
-/**
- * Public origin. On Netlify it is the deploy's own URL, so canonicals and share images resolve
- * on the site being shared; Netlify's URL becomes tekomltd.com once that domain points here.
- */
+/** Public origin: SITE_URL, which the deploy sets to https://tekomltd.com, so every canonical and share URL names the real domain. */
 export function siteUrlFrom(env: Env): string {
-    const netlify = env.CONTEXT === 'production' ? env.URL : env.DEPLOY_PRIME_URL;
-    return (env.SITE_URL ?? netlify ?? 'https://tekomltd.com').replace(/\/+$/, '');
+    return (env.SITE_URL ?? 'https://tekomltd.com').replace(/\/+$/, '');
 }
 
 export const SITE_URL = siteUrlFrom(process.env);

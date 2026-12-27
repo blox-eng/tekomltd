@@ -22,7 +22,8 @@ writeFileSync(join(root, 'services', 'restore.yaml'), serviceYaml('restore', '{ 
 
 afterAll(() => rmSync(root, { recursive: true, force: true }));
 
-it('uses a tree that passes the content check', () => expect(checkContent(root)).toEqual({ ok: true, warnings: [] }));
+// A fixed day: the fixture's updates age, and the check warns 45 days after the newest one.
+it('uses a tree that passes the content check', () => expect(checkContent(root, { today: '2026-11-15' })).toEqual({ ok: true, warnings: [] }));
 
 describe('getService', () => {
     it('lists the projects of its scope in display order, and only homes when it asks for them', () => {

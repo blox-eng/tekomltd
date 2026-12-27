@@ -12,11 +12,8 @@ import { describe, pageMetadata } from '@/lib/seo';
 import { servicePhoto, shareImage, siteShareImage } from '@/lib/share';
 import { isLegalSlug, LEGAL_SLUGS } from '@/content/paths';
 
-// Unknown slugs render on demand and call notFound(). With `false`, Netlify answers a rewritten Bulgarian path
-// (`/x` → `/bg/x`) with a 500 before Next's redirects run, so one-segment redirects and 404s break (#39).
-export const dynamicParams = true;
-// Service pages list project tiles whose age counts from today: rebuild daily so it rolls over on 1 January.
-export const revalidate = 86400;
+// Every page is built ahead; the Worker answers any other address with the 404 page. The nightly deploy keeps the ages right.
+export const dynamicParams = false;
 
 type Params = { locale: Locale; slug: string };
 

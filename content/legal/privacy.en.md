@@ -1,6 +1,6 @@
 ---
 title: Privacy policy
-updated: 2026-10-14
+updated: 2026-12-26
 reviewed: false
 ---
 
@@ -19,11 +19,11 @@ E-mail for questions about personal data: [privacy@tekomltd.com](mailto:privacy@
 
 ## Data when you visit the site
 
-The site is hosted by Netlify, Inc. (USA). On every visit, Netlify's servers process technical data, as any web server does: IP address, date and time, the address of the requested page, browser type and operating system. This data is needed to deliver the page and to protect the site from abuse and attacks.
+The site is hosted by Cloudflare, Inc. (USA). On every visit, Cloudflare's servers process technical data, as any web server does: IP address, date and time, the address of the requested page, browser type and operating system. This data is needed to deliver the page and to protect the site from abuse and attacks.
 
 - Legal basis: our legitimate interest in keeping the site available and secure (Art. 6(1)(f) of the General Data Protection Regulation).
-- Retention: Netlify keeps these records for a short period set out in its terms. After that it deletes them. We do not link them to individuals.
-- Netlify is the only processor of personal data for the site. It acts on our behalf under a data processing agreement. Transfers of data to the USA rely on the European Commission's standard contractual clauses and the EU-US Data Privacy Framework.
+- Retention: Cloudflare keeps these records for a short period set out in its terms. After that it deletes them. We do not link them to individuals.
+- Cloudflare is the only processor of personal data for the site. It acts on our behalf under a data processing agreement. Transfers of data to the USA rely on the European Commission's standard contractual clauses and the EU-US Data Privacy Framework.
 
 ## Light or dark theme
 

@@ -3,7 +3,6 @@ node_modules/
 out/
 dist/
 .turbo/
-.netlify/
 .vercel/
 coverage/
 playwright-report/
@@ -47,3 +46,9 @@ apps/website/public/og/
 *.DXF
 *.dwg
 *.DWG
+# written from content/ by apps/website/scripts/redirects.ts
+apps/website/worker/redirects.json
+# cut from public/media by apps/website/scripts/resize-images.ts
+apps/website/public/_img/
+# wrangler dev state
+.wrangler/
